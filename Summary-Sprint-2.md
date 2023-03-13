@@ -1,1 +1,14 @@
-# Summary of Sprint 2
+# Summaries of Sprint 2
+## Ahmed Elalamy
+
+## Albert Troussard
+
+## Hugo Miranda-Queiros
+
+## Luca Mouchel
+
+## Thomas Houhou
+
+## Ugo Balducci
+
+# Team summary
