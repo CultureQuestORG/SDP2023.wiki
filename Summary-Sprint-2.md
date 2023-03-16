@@ -13,7 +13,7 @@ Overall and considering how much time and pain I endured to come to what I have 
 Implementing the bottom navigation bar was straight forward for the code and architecture, but I underestimated the time it took for the UI part because it was tricky to find a way change the colors of the navigation buttons when we clicked on it. Concerning the local storage of the pictures the time estimate was more accurate and overall everything went fine when implementing this feature. 
 
 ## Luca Mouchel
-
+I didn't manage my time as well as I thought I would. The tasks took more time to debug or to set up rather than coding so that's something I learned and can improve for future sprints. Otherwise, my tasks weren't too complex to implement, I needed to think of many edge cases for the login and profile creation but now everything works smoothly.
 ## Thomas Houhou
 
 ## Ugo Balducci (Scrum Master)
