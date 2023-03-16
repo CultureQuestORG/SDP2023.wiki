@@ -1,5 +1,10 @@
 # Summaries of Sprint 2
 ## Ahmed Elalamy
+Implementing the maps fragment was really uneasy at first. I lost a lot of time trying to debug fragments and activities that were not working. When I just decided to start from scratch without using any previous code from the bootcamp is when things started to flow correctly. I maybe should have done this sooner.
+Once this was resolved, the google maps API is quite well documented and the tutorial and code provided is quite easy to follow, understand and reuse. Some issues happened with the location permission when resuming the fragment, but it only took me a couple of hours max to debug.
+An issue that I encountered and that a lot of people seem to encounter as well has been testing the API and so I tried to use a ViewModel as much as possible and I tested that ViewModel instead.
+
+Overall and considering how much time and pain I endured to come to what I have done, I am proud and I can't wait for what's next! 
 
 ## Albert Troussard
 
