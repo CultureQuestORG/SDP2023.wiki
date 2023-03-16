@@ -5,6 +5,8 @@
 
 ## Hugo Miranda-Queiros
 
+Implementing the bottom navigation bar was straight forward for the code and architecture, but I underestimated the time it took for the UI part because it was tricky to find a way change the colors of the navigation buttons when we clicked on it. Concerning the local storage of the pictures the time estimate was more accurate and overall everything went fine when implementing this feature. 
+
 ## Luca Mouchel
 
 ## Thomas Houhou
