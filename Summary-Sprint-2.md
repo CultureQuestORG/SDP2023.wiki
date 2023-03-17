@@ -7,6 +7,8 @@ An issue that I encountered and that a lot of people seem to encounter as well h
 Overall and considering how much time and pain I endured to come to what I have done, I am proud and I can't wait for what's next! 
 
 ## Albert Troussard
+This sprint went pretty well since I was able to complete all my tasks but I underestimated the time to do the part related to the front-end. Also I spent a lot of time dealing with bugs I spent hours on for little result which was very frustrating.
+Overall, I'm happy with the work I have done in this sprint and looks forward for the next sprint!
 
 ## Hugo Miranda-Queiros
 
