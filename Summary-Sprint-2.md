@@ -27,6 +27,9 @@ Overall, this second sprint made me realize how difficult it is to expect a part
 
 Implementing the camera was less easy than I expected, due to the new Camera2 API that complexifies the process. I also had trouble with Cirrus tests as their emulator does not have a camera, leading to poor code coverage. So I might have underestimated the time it took me to debug it and find solutions for my problems, but now I am more efficient in simple tasks like the Help Button I did. 
 
-As for my scrum master task, it is sometimes hard to gather the team with our schedules so we sometimes talk more than a simple stand-up meeting but I think that in order to keep a good overview of what is happening, this is not bad.
+As for my scrum master task, it is sometimes hard to gather the team with our schedules so we sometimes talk more than a simple stand-up meeting but I think that in order to keep a good overview of what is happening, this is not bad. I also was greatly involved in the team's activity so I wasn't able to finish all my tasks, there is one that I will need to postpone to the next sprint.
 
 # Team summary
+
+We made good progress on the app functionalities, we have to keep on this way. However, for the next sprint, we need to tackle the branch merge earlier in order to have more time to be prepared for the demo. We also had a lot of trouble with testing some features, maybe if possible during another sprint, we will need to improve our code and tests to be more sure of what we have done.
+Finally, we needed more than just standup meetings to coordinate, but I think this can be explained by the fact that we still have core features to think about and design.
