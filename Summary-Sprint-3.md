@@ -10,6 +10,6 @@
 
 ## Thomas Houhou
 
-## Ugo Balducci (Scrum Master)
+## Ugo Balducci
 
 # Team summary
