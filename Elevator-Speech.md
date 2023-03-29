@@ -9,7 +9,7 @@ Stay tuned!
 
 # Week 2
 
-You've been working so hard on your master's thesis, so you decide to reward yourself with a little time off and decide to enhance your cultural knowledge of your city. You go to the museum, walk past monuments and artworks and you'd like to know more about the history behind. That's where CultureQuest comes in. You open the app, scan the art piece, and learn more about what it is, where it comes from, etc...
+You've been working so hard on your master's thesis, so you decide to reward yourself with a little time off and want to enhance your cultural knowledge of your city. You go to the museum, walk past monuments and artworks and you'd like to know more about the history behind. That's where CultureQuest comes in. You open the app, scan the art piece, and learn more about what it is, where it comes from, etc...
 Don't know what there is to see where you are? Go to the map tab and see what interest points are around you.
 You still want more? Create a profile and connect with people all around the globe to share your experiences and see others'
 
