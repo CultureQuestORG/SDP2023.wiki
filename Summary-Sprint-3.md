@@ -23,6 +23,9 @@ My tasks this sprint weren't very hard to implement and everything went well and
 ## Thomas Houhou
 
 ## Ugo Balducci
+I started working on my task a bit late during the sprint but I overall achieved what I expected. I had to postpone some features I implemented to wait for the testing architecture to be done next sprint. I also exceeded the 13 hours of code, but I had multiple tasks that were very different and I took some time to refactor the UI as an extra.
+
+I gained some experience on backend infrastructure for the firebase database, which helps me review PRs more easily, but I prefer to work on the UI. That is why next sprint I will do some UI tasks as well as some refactoring.
 
 # Team summary
 
