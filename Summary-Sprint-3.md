@@ -10,6 +10,9 @@ I had a lot of useful reviews from my peers and addressing them took me more tim
 Overall, I feel like my time was better estimated and managed than the last sprint, and even though I did not accomplish everything I thought I would, I still produced some quality tested code of which I am very proud.
 
 ## Albert Troussard
+I'm happy with the work I have done this sprint since I was able to implement 2 nice features: the setting page and the connection between the firebase authentification and the active user. Even though I was not able to do the last task I was supposed to implement which is the feed display, I am still satisfied with my progress.
+
+Moving forward, I will focus on completing the feed display task and continue to learn and improve my skills and time estimation. I'm excited to see what else I can achieve in the next sprint and beyond.  
 
 ## Hugo Miranda-Queiros
 This sprint I implemented the leaderboard backend and UI. For the backend it took me some time to get used to Firebase and query the database correctly but I got something working quickly. However what I really underestimated was the time it took me to achieve a good UI with a list of users and also I spent a lot of time to set up the Firebase emulator locally and on the CI in order to improve the code coverage and that is mainly what took me most of the time. With this experience next sprint I will be careful to not underestimate tasks that much anymore.
