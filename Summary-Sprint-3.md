@@ -14,6 +14,7 @@ Overall, I feel like my time was better estimated and managed than the last spri
 ## Hugo Miranda-Queiros
 
 ## Luca Mouchel
+My tasks this sprint weren't very hard to implement and everything went well and the expected time to implement them was well set except for several issues with some tests in regards to the database that were tedious to resolve and that still need some attention in the next sprint.
 
 ## Thomas Houhou
 
