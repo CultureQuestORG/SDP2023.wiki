@@ -27,6 +27,8 @@ I started working on my task a bit late during the sprint but I overall achieved
 
 I gained some experience on backend infrastructure for the firebase database, which helps me review PRs more easily, but I prefer to work on the UI. That is why next sprint I will do some UI tasks as well as some refactoring.
 
+As far as the time estimation is concerned, some tasks took fewer time (especially when repeating a previous one), others were longer due to some adaptation time.
+
 # Team summary
 
 Overall the team is working well together. During standup meetings, people seem to make a lot of progress and when they are blocked, most of the time they already know who works on what, which helps them move on quicker. There are still some time estimation issues, but I feel like it is getting better progressively.
