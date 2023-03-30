@@ -10,7 +10,7 @@ I had a lot of useful reviews from my peers and addressing them took me more tim
 Overall, I feel like my time was better estimated and managed than the last sprint, and even though I did not accomplish everything I thought I would, I still produced some quality tested code of which I am very proud.
 
 ## Albert Troussard
-I'm happy with the work I have done this sprint since I was able to implement 2 nice features: the setting page and the connection between the firebase authentification and the active user. Even though I was not able to do the last task I was supposed to implement which is the feed display, I am still satisfied with my progress.
+I'm happy with the work I have done this sprint since I was able to implement 2 nice features: the settings page and the connection between the firebase authentification and the active user. Even though I was not able to do the last task I was supposed to implement which is the feed display, I am still satisfied with my progress.
 
 Moving forward, I will focus on completing the feed display task and continue to learn and improve my skills and time estimation. I'm excited to see what else I can achieve in the next sprint and beyond.  
 
