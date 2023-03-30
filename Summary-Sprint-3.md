@@ -12,6 +12,7 @@ Overall, I feel like my time was better estimated and managed than the last spri
 ## Albert Troussard
 
 ## Hugo Miranda-Queiros
+This sprint I implemented the leaderboard backend and UI. For the backend it took me some time to get used to Firebase and query the database correctly but I got something working quickly. However what I really underestimated was the time it took me to achieve a good UI with a list of users and also I spent a lot of time to set up the Firebase emulator locally and on the CI in order to improve the code coverage and that is mainly what took me most of the time. With this experience next sprint I will be careful to not underestimate tasks that much anymore.
 
 ## Luca Mouchel
 My tasks this sprint weren't very hard to implement and everything went well and the expected time to implement them was well set. However, I ran into several issues with some tests in regards to the database that were tedious to resolve and that still need some attention in the next sprint.
