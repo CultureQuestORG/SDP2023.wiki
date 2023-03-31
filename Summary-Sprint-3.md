@@ -21,6 +21,12 @@ This sprint I implemented the leaderboard backend and UI. For the backend it too
 My tasks this sprint weren't very hard to implement and everything went well and the expected time to implement them was well set. However, I ran into several issues with some tests in regards to the database that were tedious to resolve and that still need some attention in the next sprint.
 
 ## Thomas Houhou
+On my side, this two-week sprint was very interesting as it actually led to the application's primary feature of displaying to users a insightful description of the art they just scanned. 
+In addition to that, I also worked on making the descriptions of architectures/monuments more robust, through the complementary use of OpenAI Chat GPT's API, since it was found that Wikipedia's HTML didn't allow easy parsing (through regexes) due to its lack of consistency. Even though it wasn't originally planned this way, OpenAI has also been found very useful for determining the art's score (based on its popularity), which thus was the 3rd feature I implemented during this sprint.
+
+Once again, I underestimated my sprint tasks' time. I actually find this task very difficult, as it requires, probably more than initially imagined, very clear insights into the path we're going to take to solve our issue.
+
+Overall, I'm still happy to participate in this coding adventure and find much joy in meeting up with my mates every week :).
 
 ## Ugo Balducci
 I started working on my task a bit late during the sprint but I overall achieved what I expected. I had to postpone some features I implemented to wait for the testing architecture to be done next sprint. I also exceeded the 13 hours of code, but I had multiple tasks that were very different and I took some time to refactor the UI as an extra.
