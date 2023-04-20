@@ -18,4 +18,8 @@ I'm happy with my work this sprint and my estimates were accurate enough. I usua
 
 ## Ugo Balducci
 
+During this sprint, I did not manage to finish my tasks, but I had to improve testing and finish the integration of my previous tasks. Now these features are fully integrated, and I can go on to other parts of the app next sprint. I also had trouble managing my time during this sprint, as most of the work was concentrated on this past week.
+
+I am happy to see the app improving quickly, I love making some refactoring of the UI here and there with each PR to get closer to the original idea in the design mockup.
+
 # Team summary
