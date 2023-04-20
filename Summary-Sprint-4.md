@@ -11,7 +11,7 @@ I'm really happy and proud of the work I've done this sprint since I was able to
 ## Hugo Miranda-Queiros
 
 ## Luca Mouchel
-I'm happy with my work this sprint and my estimates were accurate enough. I usually exceeded my time estimates by several hours but this time I exceeded only by 2 or 3 hours, so that's an improvement. I took some time migrating everything from the Image class to the Post class and I was quite frustrated at some point trying to find a solution to fetching posts from the database based on the scrolling action but then rolled back to fetching all the posts at once. Otherwise everything went smoothly and I enjoy working on the app. I look forward to the upcoming sprint.
+I'm happy with my work this sprint and my estimates were accurate enough. I usually exceeded my time estimates by several hours but this time I exceeded only by 2 or 3 hours, so that's an improvement. I took some time migrating everything from the Image class to the Post class and I was quite frustrated at some point trying to find a solution to fetching posts from the database based on the scrolling action but then rolled back to fetching all the posts at once. Otherwise everything went smoothly and I enjoy working on the app. I,m looking forward to the upcoming sprint.
 ## Thomas Houhou
 
 ## Ugo Balducci
