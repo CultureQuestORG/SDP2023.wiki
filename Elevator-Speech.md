@@ -13,3 +13,12 @@ You've been working so hard on your master's thesis, so you decide to reward you
 Don't know what there is to see where you are? Go to the map tab and see what interest points are around you.
 You still want more? Create a profile and connect with people all around the globe to share your experiences and see others'
 
+# Week 3
+
+Imagine that you're in Paris and have just planned to visit the Musée du Louvre. You feel very enthusiastic about it since you are very proud of your culture and you know already many things there like La Joconde or Venus de Milo. So you arrive at the museum, pass the doors, and start the visit. You observe La Joconde, Venus de Milo, and then, a terrible moment happens. You realize that you actually don't know anything else than these two things. Feeling lost, depressed, and questioning your life, you are completely disoriented and have to seat on a bench. 
+There, you desperately start scrolling the app store, before an illumination appears: you discover CultureQuest!
+With CultureQuest, you realize that you can get clear information on any art by just pointing your phone at it and pressing a single scan button. As you've lots of friends, you discover the ability to share things with them directly through the app and completely fall in love with this. As you love gaming and play competitive games like League of Legends or Trackmania, you discover the whole gamification system of CultureQuest including the leaderboard, the score associated with each piece of art, and the system of badges, and feel completely crazy about it.
+Feeling animated by a very sudden joy, you now stand up from the bench you've been seated on for too long, and decide to continue exploring the Musée du Louvre, more motivated than ever !!
+
+
+
