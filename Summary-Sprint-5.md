@@ -7,7 +7,7 @@
 
 
 ## Hugo Miranda Queiros
-
+This Sprint I was tasked with the last two big code refactoring: one on Firebase Storage and the other one on Firebase Authentication. I underestimated by 3 hours each task because I was not aware that those two Firebase services were spread and used along several files. I am happy to have centralized all the code in specific static classes and enabled the use of Firebase emulators for testing. Thanks to that now the tests do not use the real Firebase services anymore, hence they run faster with the Firebase emulators and the new tests that I wrote along the refactor of the code helped improved by 3% the overall test coverage making us closer to the 80% goal.
 
 ## Luca Mouchel
 
