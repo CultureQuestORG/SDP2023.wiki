@@ -1,6 +1,8 @@
 # Summaries of Sprint 5
 
-## Ahmed Elalamy 
+## Ahmed Elalamy
+
+My planning this sprint was not my best. I had many things to do for another project course the first week and I did not work enough on this project. When I started to work on it at the beginning of the second week, I was overcame with many issues and debug that took way more time than what I had planned. I therefore easily spent my 14h on the offline support of the map fragment, and I wasn't even able to do all that I had planned. I let my team down and I'm very sorry for doing so. I will catch up on next sprint. 
 
 
 ## Albert Troussard
