@@ -22,4 +22,4 @@ I'm quite happy with this sprint, I managed to get a lot and my time expectation
 
 
 # Team summary
-As usual the team worked well in this sprint. All the main features are now finished and we have the last two sprints to improve the UI and add some improvements in the UX and some additional features. This sprint I am very happy with the team effort to improve the code coverage that allowed to reach 80% coverage for the first time. I am confident that by pursuing like that we will finish the whole app on time.
+As usual the team worked well in this sprint. All the main features are now finished and we have the last two sprints to improve the UI and add some improvements in the UX and some additional features. This sprint I am very happy with the team effort to improve the code coverage that allowed to reach 80% coverage for the first time. Additionally the offline mode of the App works smoothly now. I am confident that by pursuing like that we will finish the whole app on time.
