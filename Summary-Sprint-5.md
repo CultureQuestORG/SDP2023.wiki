@@ -6,6 +6,7 @@ My planning this sprint was not my best. I had many things to do for another pro
 
 
 ## Albert Troussard
+This sprint I was able to complete all the tasks in the desired amount of time thanks to a good planning and I'm really happy with it.
 
 
 ## Hugo Miranda Queiros
