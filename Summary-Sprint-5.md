@@ -21,6 +21,8 @@ For the next sprint, I plan to finish the third feature I worked on during this 
 
 ## Ugo Balducci
 
+My organization during this sprint was okay. Though I started my tasks lat, I was able to merge everything before Thursday. And I even had the time for some bonus refinements of the UI. I enjoyed working on UI tasks this sprint and feel that we are coming close to the idea we had at first.
+
 
 # Team summary
 As usual the team worked well in this sprint. All the main features are now finished and we have the last two sprints to improve the UI and the UX and add some additional features. This sprint I am very happy with the team effort to improve the code coverage that allowed to reach 80% coverage for the first time. Additionally the offline mode of the App works smoothly now. I am confident that by pursuing like that we will finish the whole app on time.
