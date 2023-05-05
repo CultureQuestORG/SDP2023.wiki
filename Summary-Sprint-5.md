@@ -16,7 +16,8 @@ This Sprint I was tasked with the last two big code refactoring: one on Firebase
 I'm quite happy with this sprint, I managed to get a lot and my time expectations were relatively accurate. I dealt with opening profiles from different places, posting pictures to your collection and on the offline mode which is normally fully functional now. Excited to start next sprint as the scrum master. 
 
 ## Thomas Houhou
-
+I'm overall quite happy with this sprint. I could complete two tasks (open ai warning & error message), while almost finishing a third one (OpenAI backing up Wikipedia). Even though I originally planned the two first tasks to be way shorter, some testing took a very long time, and I ultimately decided to put the emphasis on making very good popups, with a good-looking design, animated, and with a more complex logic than a basic thing that could have actually been done in way less time. As our app is already progressing surely and rapidly, I didn't believe to be in a rush to push features the fastest as possible, so I actually took my time on these ones.
+For the next sprint, I plan to finish the third feature I worked on during this sprint, and move on to the new exciting things!
 
 ## Ugo Balducci
 
