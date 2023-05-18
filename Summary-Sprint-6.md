@@ -4,6 +4,6 @@
 ## Hugo Miranda-Queiros
 ## Luca Mouchel (Scrum master)
 ## Thomas Houhou
-## Ugo Balducci (Scrum Master)
+## Ugo Balducci
 
 # Team summary
