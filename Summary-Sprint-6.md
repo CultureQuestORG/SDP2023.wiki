@@ -10,6 +10,8 @@ This sprint I was tasked with the implementation of the architecture and service
 Personally, I am satisfied with my work this sprint. I implemented the sightseeing feature and it took a tiny bit longer than expected but overall I'm very happy with my work and time estimates. I also had the time to fix other issues that were mentioned by the coaches, by adding more precisions into why a username is not accepted
 
 ## Thomas Houhou
+During this destabilization sprint, I was tasked to create the whole backend for tournaments, which took a very long time. This time, I'm actually not that surprised and already knew that the 13 hours would be too short for it. The hardest part mainly was the required synchronization between all the Android apps for the tournament scheduling and generation, without being allowed to rely on a 3rd party server able to easily send instructions to everyone. Besides that, I'm overall still happy with my work in this sprint and appreciated the journey.
+
 ## Ugo Balducci
 
 # Team summary
