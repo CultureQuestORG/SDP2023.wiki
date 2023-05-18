@@ -9,4 +9,4 @@ Personally, I am satisfied with my work this sprint. I implemented the sightseei
 ## Ugo Balducci
 
 # Team summary
-Overall, the team worked smoothly during this destabilization sprint. Our workload was larger than expected but we managed to pull through and accomplish most of what was asked. 
+Overall, the team worked smoothly during this destabilization sprint. Our workload was larger than expected but we managed to pull through and accomplish most of what was asked. All requirements are now implemented, now we need to use the next sprint to clean up our app and all problems with UI/UX and prepare our demo for the battle of the Apps!!
