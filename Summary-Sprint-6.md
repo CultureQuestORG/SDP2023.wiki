@@ -1,6 +1,7 @@
 # Summaries of Sprint 6
 ## Ahmed Elalamy
 ## Albert Troussard
+This sprint was a bit challenging since I had a big feature to develop and I had a lot of trouble to test it so I had to spend way more time than expected but at the end I’m very proud of what I achieved as it brings a really fun side to the application
 ## Hugo Miranda-Queiros
 ## Luca Mouchel (Scrum master)
 Personally, I am satisfied with my work this sprint. I implemented the sightseeing feature and it took a tiny bit longer than expected but overall I'm very happy with my work and time estimates. I also had the time to fix other issues that were mentioned by the coaches, by adding more precisions into why a username is not accepted
