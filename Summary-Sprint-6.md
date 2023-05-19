@@ -13,6 +13,9 @@ Personally, I am satisfied with my work this sprint. I implemented the sightseei
 During this destabilization sprint, I was tasked to create the whole backend for tournaments, which took a very long time. This time, I'm actually not that surprised and already knew that the 13 hours would be too short for it. The hardest part mainly was the required synchronization between all the Android apps for the tournament scheduling and generation, without being allowed to rely on a 3rd party server able to easily send instructions to everyone. Besides that, I'm overall still happy with my work in this sprint and appreciated the journey.
 
 ## Ugo Balducci
+This destabilization sprint was a tough challenge, that pushed us the the limits of what we could do. Because of the interconnection of our tasks due to everyone focusing on specific features, I was not able to finish all on time. I was late in my organization, and waiting for the backend infrastructure which took time. But in the meantime, I also did some side tasks to take advantage of this waiting time.
+
+Overall, this challenge is for me half won as I still was able to merge some tasks by the end.
 
 # Team summary
 Overall, the team worked smoothly during this destabilization sprint. Our workload was larger than expected but we managed to pull through and accomplish most of what was asked. All requirements are now implemented, now we need to use the next sprint to clean up our app and all problems with UI/UX and prepare our demo for the battle of the Apps!!
