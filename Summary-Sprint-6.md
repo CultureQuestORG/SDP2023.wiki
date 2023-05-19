@@ -1,5 +1,8 @@
 # Summaries of Sprint 6
 ## Ahmed Elalamy
+For this sprint, I had to start working quite late. We planned to do things about notification sending differently at first, but when Hugo found the Cloud Messaging via Firebase, it sped up all I had to do. I basically had to refactor the code to work with FCM. It was not too complicated, what took me most of the time was to merge my PR. Many files were in common and git sometimes is troubled with that. It took me easily 3 hours to merge it.
+Besides that, we were able to create an incredible notification system, of which I am very proud!
+
 ## Albert Troussard
 This sprint was a bit challenging since I had a big feature to develop and I had a lot of trouble to test it so I had to spend way more time than expected but at the end I’m very proud of what I achieved as it brings a really fun side to the application
 
