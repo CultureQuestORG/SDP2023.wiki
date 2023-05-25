@@ -4,7 +4,7 @@
 ## Albert Troussard (Scrum master)
 
 ## Hugo Miranda-Queiros
-Thi
+This sprint was quite intense because it was short and a lot of small bugs needed to be fixed. I underestimated by a lot the time it would take me to solve some bugs but at the ends I am happy to have spent time improving the app and making it more robust for the BOTA!
 
 ## Luca Mouchel 
 
