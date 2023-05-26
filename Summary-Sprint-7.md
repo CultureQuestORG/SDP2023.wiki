@@ -14,6 +14,9 @@ I'm happy with my work this sprint. The estimated times were relatively correct 
 This sprint was quite exhausting and intense... It obviously wasn't even close to 7 hours in terms of time spent. After fixing some test bugs on the CI that took me a lot of time and that I don't count for this sprint, I came to fixing another thing in the tournament again, before working on the robustness of the application and fixing some more bugs. Happy about the application progress though.
 
 ## Ugo Balducci
+I am pretty happy of what was accomplished so far. I feel like we really have a complete app from now on.
+
+This sprint, I had a lot of things to do, given that I also had a pending PR from previous sprint that took much time. But I managed to finish almost everything for the end of this sprint, only tests are left to be made. It will therefore quickly be resolved.
 
 # Team summary
 Despite the intensity of this sprint, we successfully completed numerous small tasks, resulting in a well-executed phase. The short duration of the sprint posed a challenge, but we persevered and accomplished all the planned features. As a result, the CultureQuest app is now at its prime, ready to deliver an exceptional user experience.
