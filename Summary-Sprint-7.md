@@ -1,5 +1,6 @@
 # Summaries of Sprint 7
 ## Ahmed Elalamy
+This sprint was quite intensive. Doing things in one week was quite destabilizing. Most of what I did was pretty straight forward and I really felt like the experience I acquired during the semester really helped me here. The thing that really was complicated was to work with the CI which was really temperamental.
 
 ## Albert Troussard (Scrum master)
 This sprint was very intensive as we had to merge 2 completely different architecture for the tournament but hopefully the result will be worth it.
