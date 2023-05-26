@@ -8,7 +8,9 @@ This sprint was quite intense because it was short and a lot of small bugs neede
 
 ## Luca Mouchel 
 I'm happy with my work this sprint. The estimated times were relatively correct and I managed to complete all my tasks which were 1 new feature and the rest were small fixes to the existing codebase. I'm happy with the final product and excited for the BoTA!
+
 ## Thomas Houhou
+This sprint was quite exhausting and intense... It obviously wasn't even close to 7 hours in terms of time spent. After fixing some test bugs on the CI that took me a lot of time and that I don't count for this sprint, I came to fixing another thing in the tournament again, before working on the robustness of the application and fixing some more bugs. Happy about the application progress though.
 
 ## Ugo Balducci
 
