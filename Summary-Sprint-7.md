@@ -2,6 +2,7 @@
 ## Ahmed Elalamy
 
 ## Albert Troussard (Scrum master)
+This sprint was very intensive as we had to merge 2 completely different architecture for the tournament but hopefully the result will be worth it.
 
 ## Hugo Miranda-Queiros
 This sprint was quite intense because it was short and a lot of small bugs needed to be fixed. I underestimated by a lot the time it would take me to solve some bugs but at the ends I am happy to have spent time improving the app and making it more robust for the BOTA!
